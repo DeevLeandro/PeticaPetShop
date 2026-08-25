@@ -256,7 +256,7 @@ export default function App() {
 
       {/* HEADER */}
       <header className={`pt-hdr${isScrolled ? ' scrolled' : ''}`}>
-        <a href="#top" className="pt-logo">Pet<span className="heart">♥</span><b>ica</b></a>
+        <a href="#top" className="pt-logo">Pet<b>ica</b></a>
         <nav className="pt-nav">
           {navLinks.map(([href, label]) => <a key={href} href={href}>{label}</a>)}
           <a className="cta" href={wa('Ol%C3%A1!%20Quero%20agendar%20um%20banho%20e%20tosa')} target="_blank" rel="noopener noreferrer">Agendar</a>
@@ -455,7 +455,7 @@ export default function App() {
       <footer className="pt-footer">
         <div className="pt-footer-in">
           <div>
-            <a href="#top" className="pt-logo">Pet<span className="heart">♥</span><b>ica</b></a>
+            <a href="#top" className="pt-logo">Pet<b>ica</b></a>
             <p className="pt-footer-tag">Banho &amp; Tosa com amor e qualidade. Estética, acessórios e petiscos — em Camboriú, no Tabuleiro.</p>
           </div>
           <div className="pt-footer-col">
